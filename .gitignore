@@ -1,5 +1,8 @@
-._*
 .DS_Store
-*.json
-*.log
-*.twbx
+._*
+.Spotlight-V100
+.Trashes
+~
+*.tmp
+.ipynb_checkpoints/
+__pycache__/
